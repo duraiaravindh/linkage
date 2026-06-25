@@ -1,0 +1,32 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---- Excel / Office lock & temp files ----
+~$*.xlsx
+~$*.xls
+~$*.docx
+
+# ---- Large data inputs (exceed GitHub's 100 MB file limit) ----
+# parcel.csv (~504 MB) and tabs.csv (~95 MB) cannot live in a normal repo.
+# Use Git LFS or external storage if you must version them.
+input/*.csv
+input/*.xlsx
+# keep the tiny schema file:
+!input/schema.ini
+
+# ---- Generated outputs (re-creatable by the pipeline) ----
+output/
+quality_output/
+quality_output_v2/
+austin/
+
+# ---- OS noise ----
+.DS_Store
+Thumbs.db
+desktop.ini
